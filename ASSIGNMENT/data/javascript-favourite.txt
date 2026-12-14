@@ -1,0 +1,56 @@
+/* toggles between add fav and rem fav when user clicks*/    
+
+function toggleFavourite(id) {
+
+    if (favourites.includes(id)) {
+
+        favourites = favourites.filter(function(item) {
+            return item !== id;
+        });
+
+    } else {
+
+        favourites.push(id);
+
+    }
+
+    localStorage.setItem(
+        "favourites",
+        JSON.stringify(favourites)
+    );
+
+    loadPage();
+}
+
+
+/* displays favourite items only, by creating a list of all favourites named as favouriteItems */
+
+function showFavourites() {
+
+    const allCategories = [
+
+        ...categories.software,
+        ...categories.programming,
+        ...categories.github,
+        ...categories.slider,
+        ...categories.tutorials,
+        ...categories.flexbox
+
+    ];
+
+    let favouriteItems = [];
+
+    for (let i = 0; i < allCategories.length; i++) {
+
+        if (favourites.includes(allCategories[i].id)) {
+
+            favouriteItems.push(allCategories[i]);
+
+        }
+
+    }
+
+    displayItems(favouriteItems);
+}
+
+

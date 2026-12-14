@@ -1,0 +1,119 @@
+const categories = {
+
+    software: [
+        {
+            id: 1,
+            title: "Software 1",
+            image: "images/me.jpeg",
+            desc: "Write Description Here",
+            link: "pages/tutorial-1.html"
+        },
+        {
+            id: 2,
+            title: "Software 2",
+            image: "images/me.jpeg",
+            desc: "Write Description Here",
+            link: "pages/tutorial-1.html"
+        },
+        {
+            id: 3,
+            title: "Software 3",
+            image: "images/me.jpeg",
+            desc: "Write Description Here",
+            link: "pages/tutorial-1.html"
+        }
+    ],
+
+    programming: [
+        {
+            id: 4,
+            title: "Programming 1",
+            image: "images/me.jpeg",
+            desc: "Write Description Here",
+            link: "pages/tutorial-1.html"
+        },
+        {
+            id: 5,
+            title: "Programming 2",
+            image: "images/me.jpeg",
+            desc: "Write Description Here",
+            link: "pages/tutorial-1.html"
+        },
+        {
+            id: 6,
+            title: "Programming 3",
+            image: "images/me.jpeg",
+            desc: "Write Description Here",
+            link: "pages/tutorial-1.html"
+        }
+    ],
+
+    github: [
+        {
+            id: 7,
+            title: "Github 1",
+            image: "images/me.jpeg",
+            desc: "Write Description Here",
+            link: "pages/tutorial-1.html"
+        },
+        {
+            id: 8,
+            title: "Github 2",
+            image: "images/me.jpeg",
+            desc: "Write Description Here",
+            link: "pages/tutorial-1.html"
+        },
+        {
+            id: 9,
+            title: "Github 3",
+            image: "images/me.jpeg",
+            desc: "Write Description Here",
+            link: "pages/tutorial-1.html"
+        }
+    ],
+
+    slider: [
+        {
+            id: 10,
+            title: "Slider 1",
+            image: "images/me.jpeg",
+            desc: "Write Description Here",
+            link: "pages/tutorial-1.html"
+        }
+    ],
+
+    tutorials: [
+        {
+            id: 11,
+            title: "Tutorial 1",
+            image: "images/me.jpeg",
+            desc: "Write Description Here",
+            link: "pages/tutorial-1.html"
+        },
+        {
+            id: 12,
+            title: "Tutorial 2",
+            image: "images/me.jpeg",
+            desc: "Write Description Here",
+            link: "pages/tutorial-1.html"
+        },
+        {
+            id: 13,
+            title: "Tutorial 3",
+            image: "images/me.jpeg",
+            desc: "Write Description Here",
+            link: "pages/tutorial-1.html"
+        }
+    ],
+
+    flexbox: [
+        {
+            id: 14,
+            title: "Flexbox 1",
+            image: "images/me.jpeg",
+            desc: "Write Description Here",
+            link: "pages/tutorial-1.html"
+        }
+    ]
+
+};

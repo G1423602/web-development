@@ -1,0 +1,110 @@
+
+
+const categoriesList = document.querySelector("#categoriesList");
+
+let favourites = JSON.parse(localStorage.getItem("favourites")) || [];
+
+const urlParams = new URLSearchParams(window.location.search);
+
+const categoryName = urlParams.get("category");
+
+
+const catName = document.getElementById("categoriesTitle");
+catName.textContent = categoryName.toUpperCase();
+
+
+
+/* takes the lists created by user in functions below, or list category name to choose from the data above,
+then displays the results, also displays button, add to fav or rem fav.*/
+
+function displayItems(items) {
+
+    categoriesList.innerHTML = "";
+
+    for (let i = 0; i < items.length; i++) {
+
+        let buttonText = "Add Favourite";
+
+        if (favourites.includes(items[i].id)) {
+
+            buttonText = "Remove Favourite";
+
+        }
+
+        categoriesList.innerHTML += `
+            <div>
+
+                <h3 style="text-align: center">${items[i].title}</h3>
+
+                <img
+                    src="${items[i].image}"
+                    alt="${items[i].title}"
+                    width="200"
+                >
+
+                <p style="text-align: justify">${items[i].desc}</p>
+
+                <a href="${items[i].link}" style="float:right;">
+                    View More...
+                </a>
+                
+                <button onclick="toggleFavourite(${items[i].id})">
+                    ${buttonText}
+                </button>
+                
+
+            </div>
+        `;
+    }
+}
+
+
+
+
+
+/* displays all items, by creating a list of all items named as allCategories */
+function showAll() {
+
+    const allCategories = [
+
+        ...categories.software,
+        ...categories.programming,
+        ...categories.github,
+        ...categories.slider,
+        ...categories.tutorials,
+        ...categories.flexbox
+
+    ];
+
+    displayItems(allCategories);
+}
+
+
+
+
+
+
+/* loads current page, according to the selected category (category, all, or fav) */
+
+function loadPage() {
+
+    if (categoryName === "all") {
+
+        showAll();
+
+    }
+    else if (categoryName === "favourites") {
+
+        showFavourites();
+
+    }
+    else {
+
+        displayItems(
+            categories[categoryName]
+        );
+
+    }
+}
+
+loadPage();

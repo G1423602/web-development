@@ -1,0 +1,18 @@
+// burger menu code
+
+
+function toggleMenu(){
+    const burger = document.querySelector('.burger');
+    const navigation = document.querySelector('.navigation');
+
+if (!burger || !navigation) return;
+
+burger.addEventListener('click', () => {
+    navigation.classList.toggle('active');
+});
+
+}
+
+toggleMenu();
+
+
